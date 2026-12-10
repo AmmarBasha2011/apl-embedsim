@@ -1,20 +1,20 @@
 {
-  "name": "embedsim",
-  "package": "embedsim",
-  "version": "1.0.0",
-  "title": "مكتبة embedsim للغة APL",
-  "description": "مكتبة embedsim للغة APL. كلمات عربية للغة APL تلف حزمة embedsim.",
-  "entry": "embedsim_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "embedsim"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "embedsim"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-embedsim"
+ "name": "embedsim",
+ "package": "embedsim",
+ "version": "1.0.0",
+ "title": "مكتبة embedsim للغة APL",
+ "description": "حساب تشابه التضمينات بأسماء عربية: ترميز OpenAI وSentenceTransformers.",
+ "entry": "embedsim_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "embedsim"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "embedsim"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-embedsim"
 }
